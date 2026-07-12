@@ -1,0 +1,2 @@
+# This directory is a volume mount for the Neo4j database.
+# It is gitignored — only the .gitkeep file is tracked.

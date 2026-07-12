@@ -1,0 +1,2 @@
+# Specs directory — Technical specifications are generated here by the Architect persona.
+# Each component gets its own subdirectory: /specs/<component_name>/Technical_Specification.md
